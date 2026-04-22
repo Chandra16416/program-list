@@ -1,0 +1,11 @@
+# Q26. Write a program using finally and custom exceptions.
+
+class CustomError(Exception):
+    pass
+
+try:
+    raise CustomError("Custom exception occurred")
+except CustomError as e:
+    print(e)
+finally:
+    print("Finally block executed")

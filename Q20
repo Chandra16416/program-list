@@ -1,0 +1,8 @@
+# Q20. Write a program to demonstrate file pointer operations using seek().
+
+f = open("file.txt", "r")
+
+f.seek(5)
+print(f.read())
+
+f.close()

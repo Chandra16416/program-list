@@ -1,0 +1,24 @@
+# Q28. Write a program using pandas to read a CSV file and perform basic analysis.
+
+import pandas as pd
+
+# Create sample CSV (so code always works)
+data = {
+    "Name": ["Amit", "Rahul", "Sneha"],
+    "Age": [20, 22, 21],
+    "Marks": [85, 90, 88]
+}
+
+df = pd.DataFrame(data)
+
+# Save to CSV
+df.to_csv("data.csv", index=False)
+
+# Read CSV file
+df = pd.read_csv("data.csv")
+
+# Display first few rows
+print("Data:\n", df.head())
+
+# Basic analysis
+print("\nSummary:\n", df.describe())

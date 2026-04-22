@@ -1,0 +1,13 @@
+# Q27. Write a program using numpy to perform array operations (creation, indexing, arithmetic).
+
+import numpy as np
+
+# Creating an array
+arr = np.array([10, 20, 30, 40])
+
+# Indexing
+print("Element at index 2:", arr[2])
+
+# Arithmetic operations
+print("Array + 5:", arr + 5)
+print("Array * 2:", arr * 2)

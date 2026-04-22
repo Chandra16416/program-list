@@ -1,0 +1,10 @@
+# Q3. Write a program to demonstrate variable assignment and swapping values.
+
+a = 5
+b = 10
+
+print("Before swapping:", a, b)
+
+a, b = b, a   # Swapping
+
+print("After swapping:", a, b)

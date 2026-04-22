@@ -1,0 +1,9 @@
+# Q11. Write a program to count frequency of characters in a string.
+
+s = input("Enter string: ")
+freq = {}
+
+for char in s:
+    freq[char] = freq.get(char, 0) + 1
+
+print("Frequency:", freq)

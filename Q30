@@ -1,0 +1,11 @@
+# Q30. Write a program using matplotlib to plot line and bar graphs.
+
+import matplotlib.pyplot as plt
+
+x = [1, 2, 3]
+y = [2, 4, 6]
+
+plt.plot(x, y)
+plt.bar(x, y)
+
+plt.show()

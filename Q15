@@ -1,0 +1,8 @@
+# Q15. Write a program using built-in functions on list, string, and dictionary.
+
+l = [1, 2, 3]
+s = "hello"
+
+print("Length of list:", len(l))
+print("Max element:", max(l))
+print("Uppercase string:", s.upper())

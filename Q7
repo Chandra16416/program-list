@@ -1,0 +1,17 @@
+# Q7. Write a program to iterate through string, list, and dictionary using loops.
+
+s = "Python"
+l = [1, 2, 3]
+d = {"a": 1, "b": 2}
+
+print("String:")
+for char in s:
+    print(char)
+
+print("List:")
+for item in l:
+    print(item)
+
+print("Dictionary:")
+for key, value in d.items():
+    print(key, value)

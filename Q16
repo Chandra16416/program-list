@@ -1,0 +1,10 @@
+# Q16. Write functions to organize a program that performs basic operations on strings and lists.
+
+def reverse_string(s):
+    return s[::-1]
+
+def sum_list(l):
+    return sum(l)
+
+print(reverse_string("Python"))
+print(sum_list([1, 2, 3]))

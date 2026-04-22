@@ -1,0 +1,10 @@
+# Q4. Write a program using if-else to find the largest of three numbers.
+
+a, b, c = map(int, input("Enter three numbers: ").split())
+
+if a > b and a > c:
+    print("Largest:", a)
+elif b > c:
+    print("Largest:", b)
+else:
+    print("Largest:", c)

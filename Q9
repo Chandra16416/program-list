@@ -1,0 +1,12 @@
+# Q9. Demonstrate use of break, continue, and pass in loops.
+
+for i in range(5):
+    if i == 2:
+        continue   # Skip current iteration
+    if i == 4:
+        break      # Exit loop
+    print(i)
+
+# pass does nothing
+if True:
+    pass

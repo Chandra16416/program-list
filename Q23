@@ -1,0 +1,14 @@
+# Q23. Demonstrate transaction control (commit and rollback) in database operations.
+
+import sqlite3
+
+conn = sqlite3.connect("test.db")
+cur = conn.cursor()
+
+try:
+    cur.execute("INSERT INTO student VALUES(2,'X')")
+    conn.commit()
+except:
+    conn.rollback()
+
+conn.close()

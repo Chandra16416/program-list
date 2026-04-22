@@ -1,0 +1,11 @@
+# Q1. Write a program to demonstrate different numeric data types (int, float) and type conversion.
+
+a = 10          # Integer type
+b = 5.5         # Float type
+
+print("Type of a:", type(a))
+print("Type of b:", type(b))
+
+# Type conversion
+print("Float of a:", float(a))
+print("Integer of b:", int(b))

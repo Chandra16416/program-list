@@ -1,0 +1,15 @@
+# Q18. Write a program to write and append data to a file.
+
+# Writing data to file (overwrites existing content)
+with open("file.txt", "w") as f:
+    f.write("Hello World\n")
+    f.write("This is written in write mode\n")
+
+# Appending data to file (adds to existing content)
+with open("file.txt", "a") as f:
+    f.write("This line is appended\n")
+
+# Reading file to verify content
+with open("file.txt", "r") as f:
+    print("File Content:\n")
+    print(f.read())

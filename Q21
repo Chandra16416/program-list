@@ -1,0 +1,24 @@
+# Q21. Write a program to connect to a database and create a table.
+
+import sqlite3
+
+# Connect to database (creates file if not exists)
+conn = sqlite3.connect("student.db")
+
+# Create cursor object
+cursor = conn.cursor()
+
+# Create table
+cursor.execute("""
+CREATE TABLE IF NOT EXISTS students (
+    id INTEGER PRIMARY KEY,
+    name TEXT,
+    age INTEGER
+)
+""")
+
+print("Table created successfully.")
+
+# Save changes and close connection
+conn.commit()
+conn.close()

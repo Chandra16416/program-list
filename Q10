@@ -1,0 +1,7 @@
+# Q10. Write a program to perform string operations (slicing, concatenation, reversing).
+
+s = "Python"
+
+print("Slicing:", s[1:4])
+print("Concatenation:", s + " Programming")
+print("Reversing:", s[::-1])

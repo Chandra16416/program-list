@@ -1,0 +1,7 @@
+# Q24. Write a program to handle exceptions using try-except blocks.
+
+try:
+    a = int(input("Enter number: "))
+    print(10 / a)
+except:
+    print("An error occurred")
